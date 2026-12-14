@@ -1,0 +1,21 @@
+{
+  "name": "react-hooks",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "vite start --config vite.config.js",
+    "step1": "vite step-1-usestate --config vite.config.js",
+    "step2": "vite step-2-useeffect --config vite.config.js",
+    "step3": "vite step-3-custom-hook --config vite.config.js",
+    "practice": "vite practice/starter --config vite.config.js",
+    "solution": "vite practice/solution --config vite.config.js"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
+}

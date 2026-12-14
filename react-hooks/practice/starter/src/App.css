@@ -1,0 +1,211 @@
+/* Session 27 · Shopping List and Movie Night styles. Styling isn't today's topic: copy this file as it is. */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #f4f6f8;
+  color: #1f2933;
+}
+
+.app {
+  max-width: 560px;
+  margin: 40px auto;
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  margin-top: 0;
+}
+
+h2 {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+}
+
+button {
+  padding: 6px 12px;
+  border: 1px solid #c3ccd5;
+  border-radius: 6px;
+  background: #ffffff;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #eef2f6;
+}
+
+ul {
+  margin: 0 0 12px;
+  padding: 0;
+  list-style: none;
+}
+
+/* Items */
+.item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 0;
+  border-bottom: 1px solid #e4e8ec;
+}
+
+.item span:first-child {
+  flex: 1;
+}
+
+.quantity {
+  color: #66788a;
+}
+
+.item.bought span:first-child {
+  color: #9aa5b1;
+  text-decoration: line-through;
+}
+
+.empty {
+  padding: 16px;
+  border-radius: 8px;
+  background: #f4f6f8;
+  color: #66788a;
+  text-align: center;
+}
+
+.all-done {
+  color: #1a7f37;
+  font-weight: bold;
+}
+
+/* Session 25 */
+.like-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.quick-add {
+  display: flex;
+  gap: 6px;
+}
+
+/* Session 26: filter buttons */
+.filters {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.filters button.active {
+  border-color: #1f2933;
+  background: #1f2933;
+  color: #ffffff;
+}
+
+/* Session 26: the keys demo */
+.key-demo {
+  margin-bottom: 20px;
+  padding: 12px;
+  border: 1px dashed #c3ccd5;
+  border-radius: 8px;
+}
+
+.key-demo li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 0;
+}
+
+.key-demo li span {
+  width: 70px;
+}
+
+/* Session 26: the form */
+.add-form {
+  display: grid;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 2px solid #e4e8ec;
+}
+
+.add-form label {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  align-items: center;
+}
+
+.add-form input {
+  padding: 6px 8px;
+  border: 1px solid #c3ccd5;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.add-form button {
+  justify-self: start;
+}
+
+.error {
+  margin: 0 0 0 80px;
+  color: #c62828;
+  font-size: 0.9rem;
+}
+
+.preview {
+  margin: 0;
+  color: #66788a;
+}
+
+/* Practice: Movie Night */
+.movie {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 0;
+  border-bottom: 1px solid #e4e8ec;
+}
+
+.movie span:first-child {
+  flex: 1;
+}
+
+.status {
+  color: #66788a;
+  font-size: 0.9rem;
+}
+
+.movie.watched span:first-child {
+  color: #1a7f37;
+}
+
+/* Session 27: suggestions, the second component that uses useFetch */
+.suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.suggestions h2 {
+  width: 100%;
+  margin: 0;
+  color: #66788a;
+  font-size: 0.95rem;
+}
+
+.suggestions button {
+  border-style: dashed;
+}
+
+/* Session 27: the message useFetch's error shows */
+.load-error {
+  color: #c62828;
+}
