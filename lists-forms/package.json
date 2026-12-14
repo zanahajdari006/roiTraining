@@ -1,0 +1,21 @@
+{
+  "name": "lists-forms",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "vite start --config vite.config.js",
+    "step1": "vite step-1-keys --config vite.config.js",
+    "step2": "vite step-2-controlled-form --config vite.config.js",
+    "step3": "vite step-3-validation --config vite.config.js",
+    "practice": "vite practice/starter --config vite.config.js",
+    "solution": "vite practice/solution --config vite.config.js"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
+}
