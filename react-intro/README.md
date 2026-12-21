@@ -55,5 +55,3 @@ Each demo ends with a **Try it** comment: a change to make on purpose, and what 
 The project's `.gitignore` keeps `node_modules` out of Git. Never commit it: it is thousands of files, and `npm install` rebuilds it from `package.json`. If you see `node_modules` in your list of changes, stop and ask.
 
 The course outline mentions Create React App. The React team deprecated it in February 2025, so we use Vite. Old tutorial? `npm start` is `npm run dev`, port 3000 is 5173, and `src/index.js` is `src/main.jsx`.
-
-
