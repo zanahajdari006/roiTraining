@@ -1,0 +1,23 @@
+{
+  "name": "session-29-react-router",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "vite start --config vite.config.js",
+    "step1": "vite step-1-routes --config vite.config.js",
+    "step2": "vite step-2-navigation --config vite.config.js",
+    "step3": "vite step-3-parameters --config vite.config.js",
+    "step4": "vite step-4-nested --config vite.config.js",
+    "practice": "vite practice/starter --config vite.config.js",
+    "solution": "vite practice/solution --config vite.config.js"
+  },
+  "dependencies": {
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "react-router": "^8.5.5"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
+}
